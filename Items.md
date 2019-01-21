@@ -12,5 +12,10 @@
 * Saddles - Can be used to ride a variety of different tamable animals. 
 * Strong chest – Chest that holds triple normal chest amounts, but only holds mob drops.
 * Vial – what you make a potion in.
+* Fishing net - a net to catch your fish with.
+* Fish food - Fish love to eat this.
+* Fish tank filter - A filter to keep the fish tank clean. 
+* 
+* 
 * 
 * 
