@@ -7,4 +7,5 @@ Some key points.
 * A procedural generated dungeon, with set boss, treasure and "NPC" floors. 
 * Some small QoL updates to Vanillas Npcs and the quests you get as well as vanilla item prices. 
 * Some new animations for some vanilla items and Npcs. 
-* adding in many new mobs and even a few new mob types.   (E.g. Electric slimes and Minotaurs) 
+* Adding in many new mobs and even a few new mob types.   (E.g. Electric slimes and Minotaurs) 
+* Creature Breeding and raising.
