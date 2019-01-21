@@ -15,7 +15,8 @@
 * Fishing net - a net to catch your fish with.
 * Fish food - Fish love to eat this.
 * Fish tank filter - A filter to keep the fish tank clean. 
-* 
+* Fishermans hat - Max level fishing hat that provides buffs.
+*
 * 
 * 
 * 
