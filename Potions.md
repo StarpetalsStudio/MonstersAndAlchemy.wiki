@@ -1,14 +1,14 @@
 All potions will require a regent and slime Ooze to be combined in the Alchemical mixer. Rarity of regents **DO** affect potion strength
 
 * Stoneskin potion - doubles defense for the duration
-* swiftness potion - Gives a bonus to speed for the duration.
+* Swiftness potion - Gives a bonus to speed for the duration.
 * Mining potion - gives a bonus to mining for the duration.
-* combat potion - gives bonus to combat for the duration.
+* Combat potion - gives bonus to combat for the duration.
 * Reach potion - improves the tile reach range for the duration. (E.g tool and item placing range) 
 * Luck potion - Gives bonus to luck skill. ($$$)
 * Fishing potion - Gives bonus to fishing skill for the duration.
 * Charm potion - increases friendship gain for the duration.
-* foraging potion - guarantees silver - iridium grade forages for the duration. 
+* Foraging potion - guarantees silver - iridium grade forages for the duration. 
 * Time potion - Allows user to manipulate time for the duration.
 * Farming potion - Gives a bonus to farming skill for the duration.
 * Taming potion - 
