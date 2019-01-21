@@ -10,3 +10,4 @@ All of our creatures are NPCs please remember that the B = Boss, Q = Quest giver
 * Molten Slime (H, T)
 * Toxic Slime (H, T)
 * Electrified Slime (H, T) 
+* Slime cat - keeper of the Slimes (P, T)
