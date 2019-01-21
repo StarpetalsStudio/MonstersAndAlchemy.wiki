@@ -9,3 +9,10 @@ This page will detail all of the different tile-sets and mob types of our dungeo
 * Aqua Floor - A swimming tile set with some amphibious creatures.
 * Dark realms - A darker style tile set with "dark" versions of NPcs and other creatures.
 * Sand pit - A tile set of sand. New sand mobs.
+* Cloud floor - Cloud themed tile set with new "air" mobs and a tamable cloud boss. 
+* 
+* 
+* 
+* 
+* 
+*
