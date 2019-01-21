@@ -8,6 +8,7 @@
 * Potions – drink these for effects. See Potions page.
 * Potion cartridge - metal cartridge that holds a special concoction.
 * Potion launcher - Gun that launches potion cartridges.
+* Saddles - Can be used to ride a variety of different tamable animals. 
 * Strong chest – Chest that holds triple normal chest amounts, but only holds mob drops.
 * Vial – what you make a potion in.
 * 
