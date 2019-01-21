@@ -1,3 +1,4 @@
+* Ant Colony - Place down on soil. Ants will till the area in a ?x? area. This area is increased by Ant Colony population. Affects the growth rate and increases how long your plants stay watered.
 * Alchemy belt- Holds 1 set of potions, and swaps it with the potions in players hotbar with a key press. 
 * Alchemical mixer – mixes primary and secondary ingredients.
 * Alchemy books – teaches knowledge of potion making.
@@ -11,6 +12,5 @@
 * Saddles - Can be used to ride a variety of different tamable animals. 
 * Strong chest – Chest that holds triple normal chest amounts, but only holds mob drops.
 * Vial – what you make a potion in.
-* 
 * 
 * 
