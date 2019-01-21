@@ -7,3 +7,4 @@ This page will detail all of the different tile-sets and mob types of our dungeo
 * Forest Floor - A tile set that is an underground forest. It contains many woodland creatures and a few magical surprises. 
 * Electric Floor - An electrifying tile set. Many electrically charged creatures.
 * Aqua Floor - A swimming tile set with some amphibious creatures.
+* Dark realms - a darker style tile set with "dark" versions of NPcs and other creatures.
