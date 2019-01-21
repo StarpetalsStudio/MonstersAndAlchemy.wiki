@@ -17,4 +17,4 @@ All potions will require a regent and slime Ooze to be combined in the Alchemica
 * Stamina regeneration potion - regenerates stamnina at a fixed rate for the duration. 
 * Health potion - heals the player a fixed amount. 
 * Health regeneration potion - regenerates health at a fixed rate for the duration.
-* 
+* Weather potion - Allows user to change the weather. (Once a day and $$$)
