@@ -7,7 +7,7 @@ All potions will require a regent and slime Ooze to be combined in the Alchemica
 * Reach potion - improves the tile reach range for the duration. (E.g tool and item placing range) 
 * Luck potion - Gives bonus to luck skill. ($$$)
 * Fishing potion - Gives bonus to fishing skill for the duration.
-* Charm potion - increases friendship gain for the duration.
+* Charm potion - increases friendship gain and sell prices for the duration. 
 * Foraging potion - guarantees silver - iridium grade forages for the duration. 
 * Time potion - Allows user to manipulate time for the duration.
 * Farming potion - Gives a bonus to farming skill for the duration.
@@ -18,3 +18,4 @@ All potions will require a regent and slime Ooze to be combined in the Alchemica
 * Health potion - heals the player a fixed amount. 
 * Health regeneration potion - regenerates health at a fixed rate for the duration.
 * Weather potion - Allows user to change the weather. (Once a day and $$$)
+* Anti-Trash potion - No trash caught for the duration.
