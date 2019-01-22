@@ -9,3 +9,4 @@ Some key points.
 * Some new animations for some vanilla items and Npcs. 
 * Adding in many new mobs and even a few new mob types.   (E.g. Electric slimes and Minotaurs) 
 * Creature Breeding and raising with parent stats affecting children.
+* Mob fishing, adds in the ability to learn how to fish up mobs to fight. 
