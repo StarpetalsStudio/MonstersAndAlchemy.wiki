@@ -19,4 +19,4 @@ All potions will require a regent and slime Ooze to be combined in the Alchemica
 * Health regeneration potion - regenerates health at a fixed rate for the duration.
 * Weather potion - Allows user to change the weather. (Once a day and $$$)
 * Anti-Trash potion - No trash caught for the duration.
-* 
+* stealth potion - let's the user sneak by hostile mobs.
