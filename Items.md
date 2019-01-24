@@ -16,7 +16,7 @@
 * Fish food - Fish love to eat this.
 * Fish tank filter - A filter to keep the fish tank clean. 
 * Fishermans hat - Max level fishing hat that provides buffs.
-*
-* 
+* Elvish fishing line - A fishing line that while charged, shows what is hooked on it.
+* Glasses of 
 * 
 * 
