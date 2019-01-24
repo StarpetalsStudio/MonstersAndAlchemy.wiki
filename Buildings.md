@@ -8,7 +8,7 @@ These buildings will be purchasable from Robin after unlocking from Tessa and Ti
 * 
 * Creature pen - An area that holds different creatures.
 * 
-* 
+* Miniture Shroom valley - A smaller version of the Shroom valley, Used to house your little Shroom friends. 
 * 
 * 
 * 
